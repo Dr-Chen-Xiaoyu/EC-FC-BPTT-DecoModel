@@ -29,8 +29,13 @@ Jupyter notebooks provide examples of model simulation and training. To limit re
 
 `2_plot_retained26cases/` contains a notebook for generating the main manuscript plots, along with training checkpoints from an NVIDIA A100 cluster.
 
-`3_training_EC_FC_2stage/` contains two notebooks that demonstrate the two-stage EC–FC training pipeline using the hyperparameters of the best-performing model.
+`3_training_EC_FC_2stage/` contains two notebooks that demonstrate the two-stage EC–FC training pipeline using the hyperparameters of the best-performing model. The original notebook code is available in the `original_code` subfolder.
 
-`4_training_hybrid_loss/` contains one notebook that demonstrates single-stage EC–FC training with a hybrid loss.
+`4_training_hybrid_loss/` contains one notebook that demonstrates single-stage EC–FC training with a hybrid loss. The original notebook code is available in the `original_code` subfolder.
 
-The Python modules provide model, simulation, training, analysis, and plotting functions.
+The Python function modules provide model, simulation, training, analysis, and plotting functions.
+
+# License
+Copyright (c) 2026 [Dr. Xiaoyu Chen]
+
+This project is licensed under the [MIT License](https://opensource.org/license/MIT).
